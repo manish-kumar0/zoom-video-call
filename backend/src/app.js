@@ -20,7 +20,7 @@ app.use("/api/v1/users", userRoutes);
 
 const start = async () => {
     app.set("mongo_user")
-    const connectionDb = await mongoose.connect("plase provide your MONGODB_URL")
+    const connectionDb = await mongoose.connect("mongodb+srv://singhmanish8473773:manish123451@cluster1.ji8jij1.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1")
 
     console.log(`MONGO Connected DB HOst: ${connectionDb.connection.host}`)
     server.listen(app.get("port"), () => {
